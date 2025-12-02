@@ -8,6 +8,10 @@ from app.routes.auth import router as auth_router
 from app.routes.database import router as database_router
 from app.routes.clients import router as clients_router
 from app.routes.interactions import router as interactions_router
+from app.routes.orchestrator import router as orchestrator_router
+from app.routes.followups import router as followups_router
+from app.routes.lead_intel import router as lead_intel_router
+from app.routes.twilio_webhook import router as twilio_webhook_router
 from app.core.exceptions import (
     validation_exception_handler,
     http_exception_handler,
@@ -42,6 +46,10 @@ app.include_router(auth_router, prefix="/auth")
 app.include_router(database_router, prefix="/api")
 app.include_router(clients_router, prefix="/api")
 app.include_router(interactions_router, prefix="/api")
+app.include_router(orchestrator_router, prefix="/api")
+app.include_router(followups_router, prefix="/api")
+app.include_router(lead_intel_router, prefix="/api")
+app.include_router(twilio_webhook_router, prefix="/api")
 
 
 @app.get("/")
