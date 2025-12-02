@@ -1,0 +1,16 @@
+# Python dependencies for Fly.io deployment
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+supabase==2.4.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator==2.1.0
+pyjwt==2.8.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+openai==1.12.0
+anthropic==0.18.1
+requests==2.31.0
+httpx==0.24.1
+twilio==8.11.0
